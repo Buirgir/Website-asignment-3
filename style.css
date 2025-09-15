@@ -1,0 +1,14 @@
+h1{
+    background-color: brown;
+    color: salmon;
+}
+h2{
+    background-color: rgba(81, 128, 0, 0.667);
+    color: lightgreen;
+}
+p{
+    color: rgb(35, 60, 20);
+}
+body{
+    background-color:rgb(255, 189, 251) ;
+}
